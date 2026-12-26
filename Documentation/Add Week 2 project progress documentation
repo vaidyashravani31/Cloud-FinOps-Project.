@@ -1,0 +1,32 @@
+# Week 2 – Data Preparation and Preliminary Exploration
+
+## Objective
+
+To prepare the FOCUS cloud billing dataset for further analysis using Microsoft Excel.
+
+## Work Completed
+
+- Imported the FOCUS CSV dataset into Microsoft Excel.
+- Saved a separate working copy in Excel Workbook format.
+- Converted the dataset into an Excel table named FocusData.
+- Examined column headings and dataset structure.
+- Checked selected columns for blank values using Excel filters.
+- Reviewed BilledCost and EffectiveCost fields.
+- Observed zero and decimal cost values.
+- Explored the team's GitHub repository structure.
+- Identified Python scripts and notebooks related to data analysis and profiling.
+
+## Tools Used
+
+- Microsoft Excel
+- GitHub
+- Python script review
+- CSV files
+
+## Outcome
+
+Prepared a structured Excel working dataset for further validation, cloud cost analysis and dashboard development.
+
+## Status
+
+Data preparation and preliminary exploration completed. Detailed analysis is pending.
